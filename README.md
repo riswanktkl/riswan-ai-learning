@@ -1,2 +1,3 @@
 # Riswan AI Learning
-AI for common people. Learn one task today.
+AI for common people.Today I learned one task.
+Today I learned: AI helps common people finish one task.
