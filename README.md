@@ -8,3 +8,9 @@ GitHub and practical AI tools, one small step every day.
 
 ## My first AI task
 Ask: “What is your problem?” Then help with one small AI task.
+## What I teach
+- AI for common people
+- Small business visibility
+- Simple daily AI tasks
+## Learn with me
+- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners)
