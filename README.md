@@ -5,7 +5,6 @@ Today I learned: AI helps common people finish one task.
 I am learning AI and teaching simple AI tasks to common people.
 ## What I am learning
 GitHub and practical AI tools, one small step every day.
-Add teaching season.
 ## My first AI task
 Ask: “What is your problem?” Then help with one small AI task.
 ## What I teach
